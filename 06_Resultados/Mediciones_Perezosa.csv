@@ -1,0 +1,3 @@
+registros,registros_validos,tiempo_inmediato_ms,tiempo_perezoso_ms,memoria_inmediato_mb,memoria_perezoso_mb,ahorro_memoria_pct,equivalencia
+100000,85149,368.4462,365.0573,15.9160,0.0145,99.91,OK
+500000,425302,1994.8576,1929.1275,79.7521,0.0145,99.98,OK
